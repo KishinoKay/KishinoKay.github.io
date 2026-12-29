@@ -40,9 +40,6 @@ const Research: React.FC = () => {
             <div className="research-block">
             <h3>個人研究テーマ：{researchData.personal.theme}</h3>
                 <div className="research-content reverse">
-                    <div className="research-img-wrapper">
-                    <img src={researchData.personal.image} alt="研究イメージ" />
-                    </div>
                     <div className="research-text">
                     <h4>きっかけ</h4>
                     <p>{researchData.personal.motivation}</p>
