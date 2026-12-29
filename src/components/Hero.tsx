@@ -1,4 +1,5 @@
 import React from 'react';
+import LinkButton from './LinkButton';
 
 const Hero: React.FC = () => {
     return (
@@ -13,6 +14,9 @@ const Hero: React.FC = () => {
                 大学ではAIや画像処理、XRを学んでいます。プログラミング部では下級生へのメンターや制作物発表などを行うなど、積極的に活動しています。<br />
                 チームの足りない部分を補うことが得意です。主にPythonやC#、最近はTypeScriptを使って開発しています。
             </p>
+            <div className="profile-links">
+                <LinkButton href="https://github.com/KishinoKay" type="github" />
+            </div>
             </div>
         </div>
         </section>

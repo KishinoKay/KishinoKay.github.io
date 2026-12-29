@@ -6,7 +6,11 @@ export const worksData: Work[] = [
     {
         id: "map",
         title: "デジタル2D-3D構内マップ",
-        summary: "龍谷大学キャンパス内の迷子問題を解決するためのWebアプリ。",
+        category: "授業",
+        year: "2025",
+        featured: true,
+        award: "企業賞",
+        summary: "キャンパス内で迷う人をなくすためのWebアプリ。Unityで作った3DマップをReactの画面に組み込み、2D/3Dの切り替えと目的地までの経路探索をチームで実現しました。",
         images: ["/images/PRMap/postaer.png", "/images/PRMap/happyou.png", "/images/PRMap/image.png", "/images/PRMap/2025-10-12 035845.png", "/images/PRMap/2025-10-12 035112.png"],
         video: null,
         links: [
@@ -35,8 +39,11 @@ export const worksData: Work[] = [
     },
     {
         id: "kansaiup",
-        title: "KANSAIUP (ハッカソン開発)",
-        summary: "実在都市モデルを使った3Dアスレチックゲーム（KC3Hack 2025）。",
+        title: "KANSAIUP",
+        category: "ハッカソン",
+        year: "2025",
+        featured: true,
+        summary: "関西の街を舞台に、遊びながら地域を知ることができる3Dアスレチックゲーム（KC3Hack 2025）。実在する都市の3Dモデル、オンラインマルチプレイ、AIによる解説を、3人で7日間でまとめました。",
         images: ["/images/profile.jpg"],
         video: "https://www.youtube.com/embed/D4d2Q8z6aSA?si=oucsI7N2TbInVAJM",
         links: [
@@ -64,7 +71,8 @@ export const worksData: Work[] = [
     },
     {
         id: "shikou",
-        title: "嗜好一致度測定アプリ (個人開発)",
+        title: "嗜好一致度測定アプリ",
+        category: "個人開発",
         summary: "ユーザーの嗜好と特定個人の嗜好データ群との一致度を予測・可視化するアプリ。",
         images: ["/images/profile.jpg"],
         video: "https://www.youtube.com/embed/ohMR_FIygZo?si=x6WeM34CzFDTJI6R",
@@ -93,6 +101,7 @@ export const worksData: Work[] = [
     {
         id: "papers",
         title: "Papers-Please_feat-RYUKOKU-",
+        category: "チーム開発",
         summary: "「Papers, Please」風のゲームシステムをUnityで再現したオリジナル作品。",
         images: ["/images/Papers-Please_feat-RYUKOKU-/2025-10-12 034402.png", "/images/Papers-Please_feat-RYUKOKU-/2025-12-06 023647.png"],
         video: null,
@@ -116,6 +125,7 @@ export const worksData: Work[] = [
     {
         id: "handson-adventure",
         title: "Hands-on Adventure",
+        category: "個人開発",
         summary: "「じゃんけん」をテーマにした、ゲーム初心者でも直感的に遊べる2Dアクションゲーム。",
         images: ["/images/janken/2026-01-06 002429.png", "/images/janken/2026-01-06 002848.png"],
         video: null,
@@ -143,6 +153,7 @@ export const worksData: Work[] = [
     {
         id: "minutes-app",
         title: "議事録文字起こしアプリ (製作途中)",
+        category: "個人開発",
         summary: "動画・音声データをWhisperで文字起こしし、Gemini APIで要約・清書するWebアプリ。",
         images: [],
         video: null,
@@ -170,6 +181,7 @@ export const worksData: Work[] = [
     {
         id: "spy-shogi",
         title: "間諜将棋 (製作途中)",
+        category: "チーム開発",
         summary: "奪われた駒が「間諜」として裏切る、疑心暗鬼の心理戦将棋。",
         images: [],
         video: null,
@@ -198,6 +210,7 @@ export const worksData: Work[] = [
     {
         id: "time-is-money",
         title: "TimeIsMoney",
+        category: "チーム開発",
         summary: "プレイヤーが止まると時間も遅くなる、戦略的FPSゲーム。龍谷大学瀬田キャンパス7号館を舞台に、敵をすべて倒すことを目指す。",
         images: [],
         video: "https://www.youtube.com/embed/QzaIBOHISHo?si=NVy5l0-7S8aY4Nju",
@@ -228,7 +241,9 @@ export const worksData: Work[] = [
     {
         id: "virtual-archery",
         title: "VIRTUAL ARCHERY",
-        summary: "VR技術を活用し、身体動作をダイレクトに物理演算へ反映させることで、現実の弓道に近い直感的な操作感を実現したVRアーチェリーシステム。",
+        category: "授業",
+        featured: true,
+        summary: "ボタン操作ではなく、弓を引く動作そのもので矢を放てるVRアーチェリー。両手のコントローラーの距離と角度から弦の引き量を計算し、矢の軌道や刺さり方に反映しています。",
         images: [],
         video: "https://www.youtube.com/embed/ygovpOaFezE?si=MVH0o5SxybAoxVHW",
         links: [
@@ -273,14 +288,14 @@ export const skillsData: Skill[] = [
 
 // 3. 経験データ
 export const experienceData: Experience[] = [
-    { date: "2025.12 (3日間)", title: "スクウェア・エニックス AIハッカソン", desc: "Pygameを用いて生成AIを組み込んだゲーム開発。" },
-    { date: "2025.09", title: "藤本研究室に配属", desc: "XR Interface Lab (龍谷大学 先端理工学部 知能情報メディア課程 藤本研究室) に配属。研究内容をARを利用したコミュニケーション支援システム開発に決定。" },
-    { date: "2025.08 (5日間)", title: "Sky株式会社 インターン", desc: "ReactとTypeScriptを用いたWebアプリケーションの改修を経験。"},
-    { date: "2025.06 ~ 2025.09", title: "プロジェクトリサーチ", desc: "チームのPMとして「3D構内マップ」を企画・開発。技術選定からタスク管理、3Dモデリングまで幅広く担当。企業賞を受賞しました。" },
-    { date: "2025.02 (7日間)", title: "KC3Hack 2025 学生ハッカソン参加", desc: "3人チームのPMとして企画から参加。リアルな都市モデルとAIを活用した3Dゲームを完成させました。" },
-    { date: "2024.9", title: "基本情報技術者試験 合格", desc: "独学の勉強により、基本情報技術者試験に合格。" },
-    { date: "大学入学(2023年4月)", title: "龍谷大学 先端理工学部 知能情報メディア課程", desc: "AI・機械学習とXR技術を学習。プログラミング認定同好会Horizon所属" },
-    { date: "高校時代(2021年4月〜2022年3月)", title: "SSH 課題研究（化学ゼミ）", desc: "「竹炭による硝酸イオンの吸着」を探究。分光光度計や遠心分離機、恒温槽等の分析機器を用いPPDACサイクルを実践。予想外の実験結果に対し、仮説の再構築や誤差要因の分析を粘り強く行い、科学的なプロセスを体得しました。" , url: "https://oil-bobcat-321.notion.site/SSH-2c09a84f9a5d801bb4acf87dfdcb78aa?source=copy_link", type: "notion" as LinkType , note: "Notionで詳細を見る" },
+    { kind: "activity", date: "2025.12 (3日間)", title: "スクウェア・エニックス AIハッカソン", desc: "Pygameを用いて生成AIを組み込んだゲーム開発。" },
+    { kind: "education", date: "2025.09", title: "藤本研究室に配属", desc: "XR Interface Lab (龍谷大学 先端理工学部 知能情報メディア課程 藤本研究室) に配属。研究内容をARを利用したコミュニケーション支援システム開発に決定。" },
+    { kind: "activity", date: "2025.08 (5日間)", title: "Sky株式会社 インターン", desc: "ReactとTypeScriptを用いたWebアプリケーションの改修を経験。"},
+    { kind: "activity", date: "2025.06 ~ 2025.09", title: "プロジェクトリサーチ", desc: "チームのPMとして「3D構内マップ」を企画・開発。技術選定からタスク管理、3Dモデリングまで幅広く担当。企業賞を受賞しました。" },
+    { kind: "activity", date: "2025.02 (7日間)", title: "KC3Hack 2025 学生ハッカソン参加", desc: "3人チームのPMとして企画から参加。リアルな都市モデルとAIを活用した3Dゲームを完成させました。" },
+    { kind: "activity", date: "2024.9", title: "基本情報技術者試験 合格", desc: "独学の勉強により、基本情報技術者試験に合格。" },
+    { kind: "education", date: "大学入学(2023年4月)", title: "龍谷大学 先端理工学部 知能情報メディア課程", desc: "AI・機械学習とXR技術を学習。プログラミング認定同好会Horizon所属" },
+    { kind: "education", date: "高校時代(2021年4月〜2022年3月)", title: "SSH 課題研究（化学ゼミ）", desc: "「竹炭による硝酸イオンの吸着」を探究。分光光度計や遠心分離機、恒温槽等の分析機器を用いPPDACサイクルを実践。予想外の実験結果に対し、仮説の再構築や誤差要因の分析を粘り強く行い、科学的なプロセスを体得しました。" , url: "https://oil-bobcat-321.notion.site/SSH-2c09a84f9a5d801bb4acf87dfdcb78aa?source=copy_link", type: "notion" as LinkType , note: "Notionで詳細を見る" },
 ];
 
 // 4. 研究データ

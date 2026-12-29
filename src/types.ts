@@ -18,9 +18,16 @@ export interface WorkDetails {
     commitment: string[];
 }
 
+// 作品の区分。入社後の実績は '仕事' を使う
+export type WorkCategory = '仕事' | '授業' | 'ハッカソン' | '個人開発' | 'チーム開発';
+
 export interface Work {
     id: string;
     title: string;
+    category: WorkCategory;
+    year?: string;       // 制作年。未入力なら表示しない
+    featured?: boolean;  // true の作品は「代表作」として大きく表示する
+    award?: string;
     summary: string;
     images: string[];
     video: string | null;
@@ -35,7 +42,11 @@ export interface Skill {
 }
 
 // 経験データの型定義
+// 'work' は該当が1件もなければ見出しごと表示しない
+export type ExperienceKind = 'work' | 'education' | 'activity';
+
 export interface Experience {
+    kind: ExperienceKind;
     date: string;
     title: string;
     desc: string;
