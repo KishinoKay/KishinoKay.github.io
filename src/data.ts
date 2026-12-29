@@ -199,14 +199,14 @@ export const worksData: Work[] = [
         id: "time-is-money",
         title: "TimeIsMoney",
         summary: "プレイヤーが止まると時間も遅くなる、戦略的FPSゲーム。龍谷大学瀬田キャンパス7号館を舞台に、敵をすべて倒すことを目指す。",
-        images: [], // 画像データは提供されていないため空配列
+        images: [],
         video: "https://www.youtube.com/embed/QzaIBOHISHo?si=NVy5l0-7S8aY4Nju",
         links: [
             {url: "https://youtu.be/QzaIBOHISHo?si=NVy5l0-7S8aY4Nju", type: "youtube" as LinkType },
             {url: "https://oil-bobcat-321.notion.site/Timeismoney-2ef9a84f9a5d8057951bf5e62c5055bd?source=copy_link", type: "notion" as LinkType }
         ],
         details: {
-            overview: "「Timels Money」は、自分も敵も一撃で倒れる緊張感のあるFPS。最大の特徴は『プレイヤーが止まっている間は時間の進みが極端に遅くなる』システムで、弾幕を避けながら慎重に行動する戦略性が求められる。",
+            overview: "「TimeIsMoney」は、自分も敵も一撃で倒れる緊張感のあるFPS。最大の特徴は『プレイヤーが止まっている間は時間の進みが極端に遅くなる』システムで、弾幕を避けながら慎重に行動する戦略性が求められる。",
             devPeriod: "2週間",
             teamSize: "5人",
             techStack: "Unity, Blender, Discord, GitHub, Notion, Canva",
@@ -229,16 +229,16 @@ export const worksData: Work[] = [
         id: "virtual-archery",
         title: "VIRTUAL ARCHERY",
         summary: "VR技術を活用し、身体動作をダイレクトに物理演算へ反映させることで、現実の弓道に近い直感的な操作感を実現したVRアーチェリーシステム。",
-        images: [], // 画像データは提供されていないため空配列
+        images: [],
         video: "https://www.youtube.com/embed/ygovpOaFezE?si=MVH0o5SxybAoxVHW",
         links: [
             {url: "https://github.com/KishinoKay/VRsample", type: "github" as LinkType },
             {url: "https://youtu.be/ygovpOaFezE?si=UY8qIxlL7L2kq4TX", type: "youtube" as LinkType }
-        ], // PDFおよび動画内にGitHub等のリンク記載なし
+        ],
         details: {
             overview: "大学の知能情報メディアセミナーにおいて、空間的な身体性を最大限に活かしたVRアプリケーションを設計・開発。既存のボタン操作ではなく、プレイヤーの動作が物理演算に直結する没入感の高いシステムを構築。",
-            devPeriod: "4日", // レポート内に具体的な期間の記載なし
-            teamSize: "1人", // レポートの氏名記載および文脈（「設計・開発した」）より個人開発と推測
+            devPeriod: "4日",
+            teamSize: "1人",
             techStack: "Unity (C#), Blender, VOICEVOX, Audacity",
             role: "企画、設計、開発、3Dモデリング、サウンド調整",
             techPoints: [
@@ -268,7 +268,7 @@ export const skillsData: Skill[] = [
     { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
     { name: "Blender", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" },
     { name: "Git", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" },
-    { name: "AI/ML", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" },
+    { name: "AI/ML", icon: "/images/icons/ai-ml.svg" },
 ];
 
 // 3. 経験データ

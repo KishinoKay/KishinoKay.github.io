@@ -36,6 +36,8 @@ const Works: React.FC<Props> = ({ onWorkClick }) => {
                         allowFullScreen
                     ></iframe>
                     </div>
+                ) : work.images.length === 0 ? (
+                    <div className="no-image">画像準備中</div>
                 ) : (
                     <Swiper
                     modules={[Pagination, Navigation, Autoplay]}

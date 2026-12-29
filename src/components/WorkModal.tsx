@@ -25,6 +25,8 @@ const WorkModal: React.FC<Props> = ({ work, onClose }) => {
                 <div className="video-container">
                     <iframe src={work.video} title={work.title} frameBorder="0" allowFullScreen></iframe>
                 </div>
+            ) : work.images.length === 0 ? (
+                <div className="no-image">画像準備中</div>
             ) : (
                 <Swiper
                     modules={[Pagination, Navigation]}
