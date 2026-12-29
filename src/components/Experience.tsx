@@ -13,7 +13,7 @@ const Experience: React.FC = () => {
     return (
         <section id="experience" className="section">
         <div className="container">
-            <h2 className="section-title">Experience</h2>
+            <h2 className="section-title">Education & Activities</h2>
             {GROUPS.map(({ kind, label }) => {
                 const items = experienceData.filter((exp) => exp.kind === kind);
                 if (items.length === 0) return null;
