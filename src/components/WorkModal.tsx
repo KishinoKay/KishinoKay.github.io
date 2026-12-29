@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import type { Work } from '../types';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Pagination, Navigation } from 'swiper/modules';
@@ -13,12 +13,29 @@ type Props = {
 };
 
 const WorkModal: React.FC<Props> = ({ work, onClose }) => {
+    const closeRef = useRef<HTMLButtonElement>(null);
+
+    // 開いたら「閉じる」に、閉じたら元のボタンにフォーカスを移す。Escキーでも閉じる
+    useEffect(() => {
+        if (!work) return;
+        const opener = document.activeElement as HTMLElement | null;
+        closeRef.current?.focus({ preventScroll: true });
+        const onKeyDown = (e: KeyboardEvent) => {
+            if (e.key === 'Escape') onClose();
+        };
+        document.addEventListener('keydown', onKeyDown);
+        return () => {
+            document.removeEventListener('keydown', onKeyDown);
+            opener?.focus({ preventScroll: true });
+        };
+    }, [work, onClose]);
+
     if (!work) return null;
 
     return (
         <div className="modal" style={{ display: 'flex' }} onClick={onClose}>
-        <div className="modal-content" onClick={(e) => e.stopPropagation()}>
-            <span className="modal-close" onClick={onClose}>&times;</span>
+        <div className="modal-content" role="dialog" aria-modal="true" aria-label={work.title} onClick={(e) => e.stopPropagation()}>
+            <button type="button" className="modal-close" aria-label="閉じる" ref={closeRef} onClick={onClose}>&times;</button>
             
             <div className="modal-swiper-container">
             {work.video ? (
@@ -37,7 +54,7 @@ const WorkModal: React.FC<Props> = ({ work, onClose }) => {
                 >
                     {work.images.map((img, idx) => (
                     <SwiperSlide key={idx}>
-                        <img src={img} alt="detail" style={{width:'100%', maxHeight:'60vh', objectFit:'contain'}} />
+                        <img src={img} alt="detail" />
                     </SwiperSlide>
                     ))}
                 </Swiper>

@@ -11,7 +11,7 @@ export const worksData: Work[] = [
         featured: true,
         award: "企業賞",
         summary: "龍谷大学キャンパス内の迷子問題を解決するためのWebアプリ。",
-        images: ["/images/PRMap/postaer.png", "/images/PRMap/happyou.png", "/images/PRMap/image.png", "/images/PRMap/2025-10-12 035845.png", "/images/PRMap/2025-10-12 035112.png"],
+        images: ["/images/PRMap/postaer.webp", "/images/PRMap/happyou.webp", "/images/PRMap/image.webp", "/images/PRMap/2025-10-12 035845.webp", "/images/PRMap/2025-10-12 035112.webp"],
         video: null,
         links: [
             {label: "アプリを開く",url: "https://r-navi.math.ryukoku.ac.jp/", type: "other" as LinkType },
@@ -44,7 +44,7 @@ export const worksData: Work[] = [
         year: "2025",
         featured: true,
         summary: "実在都市モデルを使った3Dアスレチックゲーム（KC3Hack 2025）。",
-        images: ["/images/profile.jpg"],
+        images: ["/images/profile.webp"],
         video: "https://www.youtube.com/embed/D4d2Q8z6aSA?si=oucsI7N2TbInVAJM",
         links: [
             {url: "https://github.com/kc3hack/2025_21", type: "github" as LinkType },
@@ -74,7 +74,7 @@ export const worksData: Work[] = [
         title: "嗜好一致度測定アプリ (個人開発)",
         category: "個人開発",
         summary: "ユーザーの嗜好と特定個人の嗜好データ群との一致度を予測・可視化するアプリ。",
-        images: ["/images/profile.jpg"],
+        images: ["/images/profile.webp"],
         video: "https://www.youtube.com/embed/ohMR_FIygZo?si=x6WeM34CzFDTJI6R",
         links: [
             {url: "https://github.com/KishinoKay/DOMINATORN", type: "github" as LinkType },
@@ -103,7 +103,7 @@ export const worksData: Work[] = [
         title: "Papers-Please_feat-RYUKOKU-",
         category: "チーム開発",
         summary: "「Papers, Please」風のゲームシステムをUnityで再現したオリジナル作品。",
-        images: ["/images/Papers-Please_feat-RYUKOKU-/2025-10-12 034402.png", "/images/Papers-Please_feat-RYUKOKU-/2025-12-06 023647.png"],
+        images: ["/images/Papers-Please_feat-RYUKOKU-/2025-10-12 034402.webp", "/images/Papers-Please_feat-RYUKOKU-/2025-12-06 023647.webp"],
         video: null,
         links: [{url: "https://github.com/KishinoKay/Papers-Please_feat-RYUKOKU-", type: "github" as LinkType }],
         details: {
@@ -127,7 +127,7 @@ export const worksData: Work[] = [
         title: "Hands-on Adventure",
         category: "個人開発",
         summary: "「じゃんけん」をテーマにした、ゲーム初心者でも直感的に遊べる2Dアクションゲーム。",
-        images: ["/images/janken/2026-01-06 002429.png", "/images/janken/2026-01-06 002848.png"],
+        images: ["/images/janken/2026-01-06 002429.webp", "/images/janken/2026-01-06 002848.webp"],
         video: null,
         links: [
             {url: "https://github.com/KishinoKay/JankenGame", type: "github" as LinkType }
@@ -303,7 +303,7 @@ export const researchData = {
     lab: {
         name: "藤本研究室 (XR Interface Lab)",
         sub: "龍谷大学 先端理工学部 知能情報メディア課程",
-        image: "/images/Study/xr-interaface-lab.png",
+        image: "/images/Study/xr-interaface-lab.webp",
         description: `「XRにより、苦手を得意に、得意をもっと得意に、より生きやすく」
     人が社会で生きていくには、学習、仕事、対話など様々なスキルが必要です。しかし、個人の特性と求められるスキルのミスマッチが「生きづらさ」を生むことがあります。
     本研究室では、拡張現実感(AR)とバーチャルリアリティ(VR)技術を用いて、人がスキルを効率的に習得したり、ハンディキャップを技術で補ったりするシステムを研究しています。`,
