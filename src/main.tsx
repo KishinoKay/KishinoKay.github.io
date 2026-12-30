@@ -8,3 +8,6 @@ createRoot(document.getElementById('root')!).render(
     <App />
   </StrictMode>,
 )
+
+// 書体は後から読み込む。届くまでは端末の書体で表示されるので、最初の表示を待たせない
+import('./fonts')

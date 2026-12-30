@@ -13,6 +13,7 @@
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
+    "@fontsource/zen-kaku-gothic-new": "^6.0.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "swiper": "^12.0.3"
